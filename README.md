@@ -29,5 +29,5 @@
 <br>
 
 <p align="center">
-  <img src="assets/footer.svg" alt="Thanks for stopping by" width="100%">
+  <img src="assets/footer.svg" alt="Thanks for stopping by XhuuLL" width="100%">
 </p>
