@@ -1,26 +1,27 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=250&section=header&text=Halo,%20I'm%20Xhuull!&fontSize=70&fontAlign=50&fontAlignY=35&desc=Informatics%20Student&descSize=25&descAlign=50&descAlignY=60" width="100%"/>
-</div>
+<h1 align="center">Fatkhul</h1>
 
-### 👋 About Me
-<p align="left">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00c6ff&width=435&lines=Informatics+Engineering+Student;Promt+Engineer;Arduino+Enthusiast;Multiboot+OS+Explorer" alt="Typing SVG" />
+<p align="center">
+  Informatics Engineering student<br>
+  Prompt engineering · Arduino · Multiboot OS
 </p>
 
-I'm **Fatkhul**, an Informatics Engineering student. I enjoy experimenting with **Games, React,** and **DualOS**.
-- 🌱 Currently studying on: **Youtube, haha**
-- ⚡ Currently studying: **Next.js & Network Security**
-- 💬 Ask me about: **PHP, React, Supabase, & Multiboot OS**
-- 📫 LinkedIn: **https://www.linkedin.com/in/akhmad-fatkhul-arifin-632a383a6**
+<p align="center">
+  <a href="https://www.linkedin.com/in/akhmad-fatkhul-arifin-632a383a6">LinkedIn</a>
+</p>
 
 ---
 
-### 🛠️ Tech Stack & Tools
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,js,laravel,php,supabase,mysql,linux,git,vercel,arduino&perline=7" />
-  </a>
+I enjoy building and experimenting with games, React, and multiboot systems.
+
+- **Learning:** Next.js, Network Security
+- **Ask me about:** PHP, React, Supabase, Multiboot OS
+- **Interests:** Games, Arduino, Prompt Engineering
+
+### Tech stack
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,js,laravel,php,supabase,mysql,linux,git,vercel,arduino&perline=7&theme=dark">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,js,laravel,php,supabase,mysql,linux,git,vercel,arduino&perline=7&theme=light" alt="Tech stack">
+  </picture>
 </p>
-
-
-
