@@ -7,28 +7,23 @@
 </p>
 
 <p align="center">
-  I enjoy building and experimenting with games, React, and multiboot systems.
+  <i>I enjoy building and experimenting with games, React, and multiboot systems.</i>
 </p>
 
 <p align="center">
-  <b>Learning</b> &nbsp;Next.js · Network Security<br>
-  <b>Ask me about</b> &nbsp;React · Laravel · Multiboot OS<br>
-  <b>Interests</b> &nbsp;Games · Arduino · Prompt Engineering
-</p>
-
-<br>
-
-<h3 align="center">Tech Stack</h3>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,nextjs,react,laravel,arduino&perline=5&theme=dark">
-    <img src="https://skillicons.dev/icons?i=flutter,nextjs,react,laravel,arduino&perline=5&theme=light" alt="Flutter, Next.js, React, Laravel, Arduino">
-  </picture>
+  <img src="assets/about.svg" alt="Learning: Next.js, Network Security. Ask me about: React, Laravel, Multiboot OS. Interests: Games, Arduino, Prompt Engineering." width="100%">
 </p>
 
 <p align="center">
-  <sub>Flutter &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; React &nbsp;·&nbsp; Laravel &nbsp;·&nbsp; Arduino</sub>
+  <img src="assets/stack-title.svg" alt="Tech Stack" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://flutter.dev"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="68" alt="Flutter"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://nextjs.org"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="68" alt="Next.js"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="68" alt="React"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://laravel.com"><img src="https://skillicons.dev/icons?i=laravel&theme=dark" width="68" alt="Laravel"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.arduino.cc"><img src="https://skillicons.dev/icons?i=arduino&theme=dark" width="68" alt="Arduino"></a>
 </p>
 
 <br>
